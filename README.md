@@ -1,10 +1,8 @@
 # Hi, I'm Shivam Mittal 👋
 
-**MSCS @ UW–Madison** | Former Qualcomm ML Intern (Autonomous Driving) | Seeking full-time roles from 2027 in Agentic AI, Robotics and ML | AI/ML Researcher & Engineer | Madison, WI
+**MSCS @ UW–Madison** | Former Qualcomm ML Intern (Autonomous Driving) | Seeking full-time roles from 2027 in Robotics, ML and Agentic AI | AI/ML Researcher & Engineer | Madison, WI
 
-I work on agentic AI, world models, robot learning, and faster vision and language models. Before grad school I spent more than four years building AI products at companies including ZS Associates, Iron Mountain and TensorIoT.
-
-**Agentic AI in production:** I led multi-agent, multimodal applications used by thousands of people at ZS Associates, built agents with agentic RAG and GraphRAG, and am an inventor on a pending U.S. patent for a generative AI agent that processes documents. At Qualcomm I built agentic inference pipelines for vision-language-action models.
+I work on world models, robot learning, faster vision and language models, and agentic AI. Before grad school I spent more than four years building AI products at companies including ZS Associates, Iron Mountain and TensorIoT.
 
 [Website](https://msritian.github.io/) · [Research](https://msritian.github.io/research/) · [Resume](https://msritian.github.io/assets/Shivam_Mittal_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shivam-mittal-0b916716b/) · [Contact](https://msritian.github.io/#contact)
 
@@ -24,5 +22,9 @@ I work on agentic AI, world models, robot learning, and faster vision and langua
 - [Diffusion language models](https://github.com/msritian/Diffusion-Language-Models): a 0.5B diffusion and 0.5B autoregressive pair that beats a 3B model at filling in code.
 - [XNOR-Net](https://github.com/msritian/edge-AI): 1-bit neural networks with custom C++ kernels and 32× smaller weights.
 - [Market prediction](https://github.com/msritian/Research-Lookahead-AI): reinforcement learning post-training for forecasting, with vision-language trading agents.
+
+**Agentic AI**
+
+I led multi-agent, multimodal applications used by thousands of people at ZS Associates, built agents with agentic RAG and GraphRAG, and am an inventor on a pending U.S. patent for a generative AI agent that processes documents. At Qualcomm I built agentic inference pipelines for vision-language-action models.
 
 More details, videos and results are on my [research page](https://msritian.github.io/research/).
