@@ -1,6 +1,6 @@
 # Hi, I'm Shivam Mittal 👋
 
-**MSCS @ UW–Madison** | Former Qualcomm ML Intern (Autonomous Driving) | Seeking full-time roles from 2027 in Robotics, ML and Agentic AI | AI/ML Researcher & Engineer | Madison, WI
+**MSCS @ UW–Madison** | Former Qualcomm ML Intern (Autonomous Driving) | Seeking full-time roles from 2027 in Robotics, ML, Agentic AI and Forward Deployed Engineering (FDE) | AI/ML Researcher & Engineer | Madison, WI
 
 I work on world models, robot learning, faster vision and language models, and agentic AI. Before grad school I spent more than four years building AI products at companies including ZS Associates, Iron Mountain and TensorIoT.
 
@@ -23,8 +23,10 @@ I work on world models, robot learning, faster vision and language models, and a
 - [XNOR-Net](https://github.com/msritian/edge-AI): 1-bit neural networks with custom C++ kernels and 32× smaller weights.
 - [Market prediction](https://github.com/msritian/Research-Lookahead-AI): reinforcement learning post-training for forecasting, with vision-language trading agents.
 
-**Agentic AI**
+**Agentic AI and client deployments**
 
 I led multi-agent, multimodal applications used by thousands of people at ZS Associates, built agents with agentic RAG and GraphRAG, and am an inventor on a pending U.S. patent for a generative AI agent that processes documents. At Qualcomm I built agentic inference pipelines for vision-language-action models.
+
+Much of this work shipped directly to clients: document question answering for more than 10 clients at Iron Mountain, and private, locally hosted language models with sub-second latency at ZS Associates.
 
 More details, videos and results are on my [research page](https://msritian.github.io/research/).
